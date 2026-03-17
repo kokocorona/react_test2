@@ -6,11 +6,12 @@ export default function Strip() {
       minHeight:"350px", 
       backgroundPosition:"center",
       backgroundSize:"cover",
-      backgroundImage:"url(https://images.pexels.com/photos/7991375/pexels-photo-7991375.jpeg)"
+      backgroundImage:"url(https://images.pexels.com/photos/7991375/pexels-photo-7991375.jpeg)",
+      backgroundColor:"black"
       
       }} className='d-flex justify-content-center align-items-center text-center'>
       <div className='container text-light'>
-        <h1 className='display-2'>VOD App</h1>
+        <h1 className='display-2'>VOD App Git hub</h1>
       </div>
     </div>
   )
